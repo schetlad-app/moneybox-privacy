@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Политика конфиденциальности мобильной игры «Копилка! Точная сумма»."
+    />
+    <meta name="theme-color" content="#68439a" />
+    <title>Политика конфиденциальности — Копилка! Точная сумма</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #30243b;
+        --muted: #6f617a;
+        --purple: #68439a;
+        --purple-dark: #4b2d74;
+        --purple-soft: #f2ebf8;
+        --gold: #f2b84b;
+        --line: #e4d8ec;
+        --paper: #fffefe;
+        --background: #f7f2fb;
+        font-family:
+          Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 8% 0%, #efe2fa 0, transparent 32rem),
+          radial-gradient(circle at 92% 18%, #fff0bd 0, transparent 25rem),
+          var(--background);
+        font-size: 1rem;
+        line-height: 1.7;
+      }
+
+      a {
+        color: var(--purple-dark);
+        text-decoration-thickness: 0.1em;
+        text-underline-offset: 0.16em;
+      }
+
+      a:hover {
+        color: #8a4c9f;
+      }
+
+      a:focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+        border-radius: 4px;
+      }
+
+      .hero {
+        color: white;
+        background: linear-gradient(135deg, #4e287b, #7d4da3 58%, #9a5a9e);
+        border-bottom: 5px solid var(--gold);
+      }
+
+      .hero__inner,
+      .layout,
+      footer {
+        width: min(1120px, calc(100% - 32px));
+        margin-inline: auto;
+      }
+
+      .hero__inner {
+        padding: 54px 0 48px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 16px;
+        padding: 7px 12px;
+        color: #fff3c8;
+        background: rgb(255 255 255 / 12%);
+        border: 1px solid rgb(255 255 255 / 24%);
+        border-radius: 999px;
+        font-size: 0.875rem;
+        font-weight: 750;
+        letter-spacing: 0.02em;
+      }
+
+      .eyebrow::before {
+        content: "";
+        width: 10px;
+        height: 10px;
+        background: var(--gold);
+        border-radius: 50%;
+        box-shadow: 0 0 0 4px rgb(242 184 75 / 20%);
+      }
+
+      h1 {
+        max-width: 820px;
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 3.75rem);
+        line-height: 1.05;
+        letter-spacing: -0.035em;
+      }
+
+      .lead {
+        max-width: 750px;
+        margin: 20px 0 0;
+        color: #eee3f5;
+        font-size: clamp(1rem, 2vw, 1.2rem);
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 24px;
+        margin-top: 24px;
+        color: #e4d5ef;
+        font-size: 0.92rem;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: minmax(210px, 270px) minmax(0, 1fr);
+        gap: 32px;
+        align-items: start;
+        padding: 40px 0 56px;
+      }
+
+      nav {
+        position: sticky;
+        top: 20px;
+        padding: 20px;
+        background: rgb(255 254 254 / 88%);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        box-shadow: 0 12px 30px rgb(64 38 78 / 8%);
+        backdrop-filter: blur(12px);
+      }
+
+      nav strong {
+        display: block;
+        margin-bottom: 10px;
+        color: var(--purple-dark);
+        font-size: 0.92rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+
+      nav ol {
+        margin: 0;
+        padding-left: 22px;
+      }
+
+      nav li + li {
+        margin-top: 7px;
+      }
+
+      nav a {
+        color: var(--muted);
+        font-size: 0.92rem;
+        text-decoration: none;
+      }
+
+      article {
+        padding: clamp(22px, 5vw, 48px);
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        box-shadow: 0 20px 55px rgb(64 38 78 / 9%);
+      }
+
+      article > p:first-child {
+        margin-top: 0;
+        font-size: 1.08rem;
+      }
+
+      section {
+        scroll-margin-top: 24px;
+      }
+
+      section + section {
+        margin-top: 38px;
+        padding-top: 32px;
+        border-top: 1px solid var(--line);
+      }
+
+      h2 {
+        margin: 0 0 14px;
+        color: var(--purple-dark);
+        font-size: clamp(1.35rem, 3vw, 1.8rem);
+        line-height: 1.25;
+        letter-spacing: -0.015em;
+      }
+
+      p {
+        margin: 0 0 16px;
+      }
+
+      ul {
+        margin: 12px 0 18px;
+        padding-left: 24px;
+      }
+
+      li + li {
+        margin-top: 7px;
+      }
+
+      .notice {
+        margin: 24px 0;
+        padding: 18px 20px;
+        background: var(--purple-soft);
+        border-left: 5px solid var(--purple);
+        border-radius: 6px 18px 18px 6px;
+      }
+
+      .notice strong {
+        color: var(--purple-dark);
+      }
+
+      .contact-card {
+        padding: 20px;
+        background: linear-gradient(135deg, #f3ebf8, #fff8df);
+        border: 1px solid #e3d3e9;
+        border-radius: 20px;
+      }
+
+      .contact-card p:last-child {
+        margin-bottom: 0;
+      }
+
+      code {
+        padding: 0.15em 0.42em;
+        color: #4b2d74;
+        background: #f1e9f6;
+        border-radius: 6px;
+        font-size: 0.92em;
+        overflow-wrap: anywhere;
+      }
+
+      footer {
+        padding: 0 0 40px;
+        color: var(--muted);
+        text-align: center;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 820px) {
+        .hero__inner {
+          padding: 40px 0 36px;
+        }
+
+        .layout {
+          grid-template-columns: 1fr;
+          gap: 18px;
+          padding-top: 24px;
+        }
+
+        nav {
+          position: static;
+        }
+
+        nav ol {
+          columns: 2;
+          column-gap: 28px;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .hero__inner,
+        .layout,
+        footer {
+          width: min(100% - 20px, 1120px);
+        }
+
+        nav ol {
+          columns: 1;
+        }
+
+        article {
+          border-radius: 22px;
+        }
+      }
+
+      @media print {
+        body {
+          background: white;
+        }
+
+        .hero {
+          color: var(--ink);
+          background: white;
+          border-bottom: 2px solid var(--purple);
+        }
+
+        .lead,
+        .meta {
+          color: var(--muted);
+        }
+
+        .layout {
+          display: block;
+          width: 100%;
+          padding-top: 24px;
+        }
+
+        nav {
+          display: none;
+        }
+
+        article {
+          padding: 0;
+          border: 0;
+          box-shadow: none;
+        }
+
+        section {
+          break-inside: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">Копилка! Точная сумма</p>
+        <h1>Политика конфиденциальности</h1>
+        <p class="lead">
+          Здесь описано, какие сведения используются игрой, где хранится
+          прогресс и как работает реклама.
+        </p>
+        <div class="meta" aria-label="Сведения о документе">
+          <span>Действует с 1 декабря 2026 года</span>
+          <span>Обновлено 1 декабря 2026 года</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <nav aria-label="Содержание политики">
+        <strong>Содержание</strong>
+        <ol>
+          <li><a href="#game-data">Данные Игры</a></li>
+          <li><a href="#ads">Реклама</a></li>
+          <li><a href="#purposes">Цели обработки</a></li>
+          <li><a href="#sharing">Передача данных</a></li>
+          <li><a href="#retention">Хранение и удаление</a></li>
+          <li><a href="#choices">Выбор пользователя</a></li>
+          <li><a href="#children">Дети</a></li>
+          <li><a href="#security">Безопасность</a></li>
+          <li><a href="#changes">Изменения</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ol>
+      </nav>
+
+      <article>
+        <p>
+          Настоящая Политика конфиденциальности описывает обработку информации
+          при использовании мобильной игры «Копилка! Точная сумма» (далее —
+          «Игра»).
+        </p>
+        <p>
+          Разработчик Игры — Александр Шурыкин, самозанятый (далее —
+          «Разработчик»). По вопросам конфиденциальности можно написать на
+          <a href="mailto:schetlad.app@list.ru">schetlad.app@list.ru</a>.
+        </p>
+
+        <div class="notice">
+          <strong>Коротко:</strong> Игра не требует регистрации, а игровой
+          прогресс хранится на устройстве. Для показа рекламы используется
+          Yandex Mobile Ads SDK.
+        </div>
+
+        <section id="game-data">
+          <h2>1. Какие данные обрабатывает Игра</h2>
+          <p>
+            Игра не требует регистрации и не запрашивает имя, номер телефона,
+            адрес электронной почты, платёжные данные или точное местоположение
+            пользователя.
+          </p>
+          <p>Для работы Игры на устройстве локально сохраняются:</p>
+          <ul>
+            <li>прогресс кампании, результаты уровней и достижения;</li>
+            <li>
+              игровой баланс и приобретённые за внутриигровые монеты предметы;
+            </li>
+            <li>настройки звука, вибрации и визуальных эффектов;</li>
+            <li>сохранение незавершённой игровой сессии;</li>
+            <li>
+              сведения о получении ежедневных игровых наград и частоте показа
+              рекламы.
+            </li>
+          </ul>
+          <p>
+            Эти сведения хранятся на устройстве пользователя и самостоятельно
+            не передаются Разработчику. Игра не использует собственные серверы,
+            пользовательские аккаунты или собственную систему аналитики.
+          </p>
+        </section>
+
+        <section id="ads">
+          <h2>2. Реклама и сторонняя обработка данных</h2>
+          <p>
+            В Игре используется Yandex Mobile Ads SDK. Рекламный сервис может
+            автоматически обрабатывать техническую информацию для подбора и
+            показа рекламы, оценки её эффективности и предотвращения
+            мошенничества, в том числе:
+          </p>
+          <ul>
+            <li>IP-адрес и сведения о сетевом соединении;</li>
+            <li>
+              модель устройства, версию операционной системы и параметры
+              экрана;
+            </li>
+            <li>версию и идентификатор Игры;</li>
+            <li>
+              рекламный идентификатор устройства, если доступ к нему разрешён
+              системой;
+            </li>
+            <li>
+              сведения о показах рекламы, нажатиях и взаимодействии с
+              объявлениями;
+            </li>
+            <li>
+              приблизительные сведения о местоположении, определяемые по
+              техническим данным, если применимо.
+            </li>
+          </ul>
+          <p>
+            Игра не запрашивает разрешение на доступ к точному местоположению.
+            Обработка информации рекламным сервисом регулируется
+            <a href="https://yandex.ru/legal/confidential/" rel="noopener"
+              >Политикой конфиденциальности Яндекса</a
+            >
+            и
+            <a
+              href="https://yandex.ru/legal/mobileads_sdk_agreement/"
+              rel="noopener"
+              >лицензионным соглашением Yandex Mobile Ads SDK</a
+            >.
+          </p>
+          <p><strong>Создано с использованием Yandex Mobile Ads SDK.</strong></p>
+        </section>
+
+        <section id="purposes">
+          <h2>3. Цели обработки</h2>
+          <p>Информация обрабатывается для:</p>
+          <ul>
+            <li>сохранения прогресса и настроек Игры;</li>
+            <li>восстановления незавершённой партии;</li>
+            <li>предоставления игровых наград;</li>
+            <li>
+              показа, ограничения частоты и измерения эффективности рекламы;
+            </li>
+            <li>
+              обеспечения безопасности и предотвращения рекламного
+              мошенничества;
+            </li>
+            <li>выполнения требований законодательства.</li>
+          </ul>
+        </section>
+
+        <section id="sharing">
+          <h2>4. Передача информации третьим лицам</h2>
+          <p>
+            Разработчик не продаёт персональные данные пользователей.
+            Техническая информация может обрабатываться Яндексом и его
+            партнёрами в рамках работы рекламного SDK. Информация также может
+            быть раскрыта, если это прямо требуется законодательством или
+            законным требованием уполномоченного государственного органа.
+          </p>
+        </section>
+
+        <section id="retention">
+          <h2>5. Срок хранения и удаление данных</h2>
+          <p>
+            Локальные данные Игры хранятся на устройстве до очистки данных
+            приложения или его удаления. Пользователь может удалить их
+            средствами Android: в настройках приложения выбрать очистку
+            хранилища либо удалить Игру.
+          </p>
+          <p>
+            Сроки хранения информации рекламным сервисом определяются
+            документами Яндекса. По вопросам обработки такой информации
+            пользователь может обращаться к Яндексу способами, указанными в его
+            политике конфиденциальности.
+          </p>
+        </section>
+
+        <section id="choices">
+          <h2>6. Выбор пользователя</h2>
+          <p>Пользователь может:</p>
+          <ul>
+            <li>
+              отказаться от добровольного просмотра рекламы за игровую награду;
+            </li>
+            <li>
+              ограничить персонализированную рекламу или сбросить рекламный
+              идентификатор в системных настройках устройства;
+            </li>
+            <li>
+              запретить Игре доступ к сети средствами устройства, при этом
+              реклама может быть недоступна;
+            </li>
+            <li>
+              удалить локальные данные Игры путём очистки хранилища или удаления
+              приложения.
+            </li>
+          </ul>
+          <p>
+            Ограничение персонализированной рекламы не обязательно уменьшает
+            общее количество рекламных объявлений.
+          </p>
+        </section>
+
+        <section id="children">
+          <h2>7. Дети</h2>
+          <p>
+            Игра не предназначена для намеренного сбора персональных данных детей
+            и не требует предоставления личной информации. Несовершеннолетним
+            пользователям рекомендуется использовать Игру с согласия и под
+            контролем родителя или иного законного представителя.
+          </p>
+          <p>
+            Если законный представитель считает, что при использовании Игры
+            были неправомерно обработаны данные ребёнка, он может обратиться к
+            Разработчику по указанному ниже адресу.
+          </p>
+        </section>
+
+        <section id="security">
+          <h2>8. Безопасность</h2>
+          <p>
+            Разработчик принимает разумные меры для ограничения объёма
+            обрабатываемой информации и защиты локальных данных. Однако ни один
+            способ хранения или передачи информации не может гарантировать
+            абсолютную безопасность.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>9. Изменения Политики</h2>
+          <p>
+            Политика может обновляться при изменении функций Игры, состава
+            используемых сервисов или требований законодательства. Актуальная
+            версия публикуется по тому же адресу, по которому доступен настоящий
+            документ. Дата обновления указывается в начале Политики.
+          </p>
+        </section>
+
+        <section id="contacts">
+          <h2>10. Контакты</h2>
+          <div class="contact-card">
+            <p><strong>Разработчик:</strong> Александр Шурыкин, самозанятый</p>
+            <p><strong>Приложение:</strong> «Копилка! Точная сумма»</p>
+            <p>
+              <strong>Идентификатор:</strong>
+              <code>ru.kopilka.tochnayasumma</code>
+            </p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:schetlad.app@list.ru">schetlad.app@list.ru</a>
+            </p>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      © 2026 Александр Шурыкин · «Копилка! Точная сумма»
+    </footer>
+  </body>
+</html>
